@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>mapping using arrays</title>
+    </head>
+    <body>
+        <p id="lion"></p>
+        <script>
+            var tiger=[1,2,3,4,8];
+            function multiply (leo) {
+                return leo*10;
+            }
+            var leopard=tiger.map(multiply);
+            document.getElementById("lion").innerHTML="mapping arrays:"+leopard;
+            </script>
+    </body>
+</html>

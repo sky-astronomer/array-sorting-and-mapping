@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>array sorting and mapping</title>
+  </head>
+  <body>
+    <p id="A"></p>
+    <p id="B"></p>
+    <p id="C"></p>
+    <button onclick="ascending()">press to show ascending oder</button>
+    <button onclick="descending()">press to see descending oder</button>
+    <script>
+        //creating an array
+        var points = [1,2,3,4,5];
+        document.getElementById("A").innerHTML="original points:"+points;
+        //sorting in ascending order
+        function ascending () {
+            points.sort(function(a,b){
+                return a-b;
+            });
+            document.getElementById("B").innerHTML="ascending order"+points;
+        }
+                //sorting in descending order
+                    function descending() {
+                        points.sort(function (a, b) {
+                            return b - a;
+                        });
+                        document.getElementById("C").innerHTML = "descending order" + points;
+
+                    }
+    </script>
+  </body>
+</html>
